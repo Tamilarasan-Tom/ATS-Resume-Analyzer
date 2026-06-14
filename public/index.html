@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local ATS Resume Analyzer & Java Recruiter</title>
+  <!-- Modern Premium Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="glow-container">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+  </div>
+
+  <main class="app-container">
+    <!-- Header Section -->
+    <header class="app-header">
+      <div class="logo-wrapper">
+        <span class="logo-icon">🤖</span>
+        <h1 id="app-title">ATS Resume Analyzer</h1>
+      </div>
+      <p class="subtitle">AI-Powered Senior Java Recruiter & Offline Resume Optimizer</p>
+    </header>
+
+    <!-- Upload Panel Card -->
+    <section class="card upload-card" id="upload-section">
+      <div class="card-body upload-area" id="drop-zone">
+        <input type="file" id="resume-input" accept="application/pdf" hidden>
+        <div class="upload-icon">📤</div>
+        <h2>Analyze Your Resume Instantly</h2>
+        <p>Drag & drop your PDF resume here, or <span class="browse-link">click to browse</span></p>
+        <span class="file-limits">Supported formats: PDF (Max 5MB). 100% Offline & Secure.</span>
+      </div>
+    </section>
+
+    <!-- Loading Screen (Hidden by Default) -->
+    <section class="card loading-card hidden" id="loading-section">
+      <div class="loader-wrapper">
+        <div class="spinner"></div>
+        <h3>Parsing & Scoring Resume Text...</h3>
+        <p>Extracting keywords and running Java Developer JD matching algorithms.</p>
+      </div>
+    </section>
+
+    <!-- Analysis Results Section (Hidden by Default) -->
+    <div class="results-container hidden" id="results-section">
+      
+      <!-- Top Overview Dashboard Card -->
+      <section class="card dashboard-card">
+        <div class="dashboard-header">
+          <div class="candidate-meta">
+            <span class="label">Candidate Profile</span>
+            <h2 id="candidate-name">R. Sujith Kumar</h2>
+            <div class="contact-badges" id="contact-badges-container">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+          <div class="recommendation-badge-wrapper">
+            <span class="label">Recruiter Decision</span>
+            <div class="badge" id="recruiter-verdict">Strong Consider</div>
+          </div>
+        </div>
+
+        <!-- Glowing Score Circles -->
+        <div class="score-grid">
+          <!-- Circle 1: Overall -->
+          <div class="score-card main-score">
+            <div class="circle-container">
+              <svg class="score-svg" viewBox="0 0 100 100">
+                <circle class="bg-circle" cx="50" cy="50" r="42"></circle>
+                <circle class="fg-circle overall-glow" cx="50" cy="50" r="42" id="circle-overall"></circle>
+              </svg>
+              <div class="circle-text">
+                <span class="percent-val" id="val-overall">95%</span>
+              </div>
+            </div>
+            <h4>Overall ATS Score</h4>
+          </div>
+
+          <!-- Circle 2: Keyword Match -->
+          <div class="score-card">
+            <div class="circle-container">
+              <svg class="score-svg" viewBox="0 0 100 100">
+                <circle class="bg-circle" cx="50" cy="50" r="42"></circle>
+                <circle class="fg-circle keyword-glow" cx="50" cy="50" r="42" id="circle-keyword"></circle>
+              </svg>
+              <div class="circle-text">
+                <span class="percent-val" id="val-keyword">92%</span>
+              </div>
+            </div>
+            <h4>Keyword Match</h4>
+          </div>
+
+          <!-- Circle 3: Technical Skills -->
+          <div class="score-card">
+            <div class="circle-container">
+              <svg class="score-svg" viewBox="0 0 100 100">
+                <circle class="bg-circle" cx="50" cy="50" r="42"></circle>
+                <circle class="fg-circle skills-glow" cx="50" cy="50" r="42" id="circle-skills"></circle>
+              </svg>
+              <div class="circle-text">
+                <span class="percent-val" id="val-skills">94%</span>
+              </div>
+            </div>
+            <h4>Technical Skills</h4>
+          </div>
+
+          <!-- Circle 4: Formatting -->
+          <div class="score-card">
+            <div class="circle-container">
+              <svg class="score-svg" viewBox="0 0 100 100">
+                <circle class="bg-circle" cx="50" cy="50" r="42"></circle>
+                <circle class="fg-circle formatting-glow" cx="50" cy="50" r="42" id="circle-formatting"></circle>
+              </svg>
+              <div class="circle-text">
+                <span class="percent-val" id="val-formatting">100%</span>
+              </div>
+            </div>
+            <h4>Formatting Score</h4>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Tabbed Results Card -->
+      <section class="card tabs-card">
+        <!-- Navigation Header -->
+        <nav class="tabs-nav" id="tab-nav">
+          <button class="tab-btn active" data-tab="tab-overview">Overview</button>
+          <button class="tab-btn" data-tab="tab-skills">Skills Gap</button>
+          <button class="tab-btn" data-tab="tab-feedback">Recruiter Feedback</button>
+          <button class="tab-btn" data-tab="tab-improvements">Top 10 Fixes</button>
+          <button class="tab-btn" data-tab="tab-rewrites">Rewritten Sections</button>
+        </nav>
+
+        <!-- Tab Contents -->
+        <div class="tab-content-container">
+          
+          <!-- Tab 1: Overview -->
+          <div class="tab-pane active" id="tab-overview">
+            <div class="warning-banner hidden" id="safety-warning-banner">
+              ⚠️ <strong>Warning:</strong> This file looks like a NEBOSH safety answer sheet rather than a Java developer resume. Please see suggestions in the feedback sections.
+            </div>
+            <div class="grid-2">
+              <div class="overview-list-card">
+                <h3>📋 Vital Contact Verification</h3>
+                <ul class="verification-list" id="contact-verification-list">
+                  <!-- Dynamically populated -->
+                </ul>
+              </div>
+              <div class="overview-list-card">
+                <h3>💡 Recruiter Strengths & Weaknesses</h3>
+                <div class="strengths-weaknesses-wrapper">
+                  <h4>Core Strengths</h4>
+                  <ul class="check-list-positive" id="strengths-list">
+                    <li>Foundational Java concepts (Classes, Methods, Logic structure).</li>
+                    <li>Hands-on practice evident through practice exercises.</li>
+                    <li>Exceptional discipline and regulatory auditing mindset (NEBOSH).</li>
+                  </ul>
+                  <h4>Critical Gaps</h4>
+                  <ul class="check-list-negative" id="weaknesses-list">
+                    <li>Lack of enterprise backend frameworks (Spring Boot, Spring MVC).</li>
+                    <li>No database ORM references (Hibernate, JPA).</li>
+                    <li>No automated testing setups (JUnit, Mockito).</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Skills Gap -->
+          <div class="tab-pane" id="tab-skills">
+            <h3>🔍 Technical Skills & Keyword Coverage</h3>
+            <p class="tab-intro">We parsed your resume against key Java developer skill databases. Here is how your tech stack matches up:</p>
+            <div class="skills-analysis-grid" id="skills-analysis-container">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+          <!-- Tab 3: Recruiter Feedback Table -->
+          <div class="tab-pane" id="tab-feedback">
+            <h3>📈 Core Resume Element Assessments</h3>
+            <div class="table-wrapper">
+              <table class="feedback-table">
+                <thead>
+                  <tr>
+                    <th>Resume Element</th>
+                    <th>ATS Recruiter Assessment</th>
+                    <th>Deficiencies Found</th>
+                    <th>Actionable Fix</th>
+                  </tr>
+                </thead>
+                <tbody id="feedback-table-body">
+                  <!-- Dynamically populated -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 4: Top 10 Improvements -->
+          <div class="tab-pane" id="tab-improvements">
+            <h3>🚀 Action Checklist to Exceed 90% Score</h3>
+            <p class="tab-intro">Complete these concrete updates on your resume layout and text content to instantly elevate your score:</p>
+            <ul class="improvements-checklist" id="improvements-checklist-container">
+              <!-- Dynamically populated -->
+            </ul>
+          </div>
+
+          <!-- Tab 5: Rewritten Sections -->
+          <div class="tab-pane" id="tab-rewrites">
+            <h3>📝 ATS-Optimized Copy-Paste Sections</h3>
+            <p class="tab-intro">Use these pre-optimized, keyword-rich sections to instantly replace sections on your resume. These contain standard parser tags designed for maximum keyword scoring.</p>
+            
+            <!-- Section 1: Professional Summary -->
+            <div class="rewrite-container">
+              <div class="rewrite-header">
+                <h4>Professional Summary Section</h4>
+                <button class="copy-btn" data-target="rewrite-summary-text">Copy Section</button>
+              </div>
+              <textarea class="rewrite-textbox" id="rewrite-summary-text" readonly></textarea>
+            </div>
+
+            <!-- Section 2: Technical Skills -->
+            <div class="rewrite-container">
+              <div class="rewrite-header">
+                <h4>Technical Skills Section</h4>
+                <button class="copy-btn" data-target="rewrite-skills-text">Copy Section</button>
+              </div>
+              <textarea class="rewrite-textbox" id="rewrite-skills-text" readonly></textarea>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Upload Another Button -->
+      <div class="results-actions">
+        <button class="btn secondary" id="btn-upload-another">🔄 Upload and Analyze Another Resume</button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="app-footer-bar">
+    <p>⚡ Antigravity ATS Analyzer &copy; 2026. running fully locally on your system.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

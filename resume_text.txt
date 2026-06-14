@@ -1,0 +1,417 @@
+Answer sheet GIC1_IG1-0062-ENG-OBE-V1 May26 © NEBOSH 2026 page 1 of 8
+Open Book Examination
+ANSWER TEMPLATE
+Available for 24 hours
+Learner name R. Sujith Kumar
+NEBOSH learner
+number
+01030726
+Please note: if you decide not to use this template, you will need to include the same
+information on your submission, including the following:
+ your unit code (eg IG1);
+ the examination date;
+ your name;
+ your NEBOSH learner number;
+ page numbers for all pages;
+ question numbers next to each of your responses.
+The editable boxes in this document are expandable and will continue to grow as you type.
+You do not need to copy out the questions.
+Please save your completed answer document with your surname,
+your first name, and your NEBOSH learner number.
+For example, a learner called Dominic Towlson with the learner number
+12345678, will name their submission:
+Towlson Dominic, 12345678
+NEBOSH
+MANAGEMENT OF HEALTH AND SAFETY
+UNIT GIC1:
+For: NEBOSH International General Certificate in Occupational Health and Safety
+UNIT IG1:
+For: NEBOSH International General Certificate in Occupational Health and Safety
+
+-- 1 of 8 --
+
+Answer sheet GIC1_IG1-0062-ENG-OBE-V1 May26 © NEBOSH 2026 page 2 of 8
+Task 1: Employer obligations
+1
+ The employer failed to provide a safe workplace, as the workshop was
+overcrowded, poorly organised, and lacked proper separation between
+pedestrians and moving vehicles, increasing the risk of accidents, collisions, and
+serious injuries to both workers and visitors.
+ The employer failed to provide formal training to the employees working in the
+company related to safe working methods, hazards and risks present in the
+workplace.
+ The employer failed to manage the working timings as mechanics often working 10
+hours or more when demand peaks.
+ The employer failed to provide a safe equipment, as the hydraulic-powered lift was
+faulty, leaking oil, and later modified in an unsafe and unapproved manner, which
+directly contributed to the fatal accident involving the mechanic.
+ The employer failed to maintain the equipment, as the lift had not been serviced for
+more than two years, and there were no proper maintenance records available to
+confirm its safe operating condition.
+ The employer failed to establish safe systems of work, particularly for high-risk
+activities such as lifting vehicles, working under raised loads, and operating within
+the inspection pit area.
+ Risk assessments were not suitable or sufficient, as they were incomplete, not
+task-specific, and were not reviewed when workplace conditions, equipment, or
+processes changed over time.
+ The person responsible for managing safety (LM) was not competent, as they had
+no formal training in health and safety but were still expected to identify hazards
+and control risks effectively.
+ Workers were not provided with adequate information, instruction, or supervision,
+as apprentices mainly learned by watching and following the experienced workers
+instead of receiving structured and formal safety training.
+ Workers complaints about unsafe conditions, such as the leaking lift and poor
+lighting, were not taken seriously or acted upon, showing a lack of management
+commitment to safety.
+ Housekeeping standards were poor throughout the workplace, with oil spills,
+scattered tools, and trailing cables creating significant slip, trip, and fall hazards
+for workers.
+ Hazardous substances such as fuels, lubricants, and solvents were stored in an
+unsafe manner in the rear yard, increasing the risk of fire, spills, and exposure.
+ Ventilation was inadequate, as shutters were often kept closed, allowing harmful
+fumes from engines and welding activities to accumulate and affect workers
+health.
+ Emergency preparedness was insufficient, with no clear procedures, training, or
+arrangements in place to deal with serious incidents such as equipment failure or
+rescue situations.
+ There was no proper system for regular inspection, monitoring and supervision of
+workplace conditions, equipment to ensure safety compliance.
+ The health and safety policy was ineffective, as it was outdated, not signed, and not
+specific to the company, indicating a lack of proper safety management and
+leadership commitment.
+ The employer failed to allocate sufficient resources for safety, as cost-cutting
+decisions delayed essential repairs, avoided replacement of faulty equipment, and
+reduced overall safety standards.
+Task 2: Policy review
+
+-- 2 of 8 --
+
+Answer sheet GIC1_IG1-0062-ENG-OBE-V1 May26 © NEBOSH 2026 page 3 of 8
+2
+ The health and safety policy is outdated, as it is dated January 2020 and has not
+been reviewed for several years till the present condition even after the significant
+changes in the business, including new equipment and increased workforce.
+ The health and safety policy is not signed by senior management, which shows a
+lack of commitment and accountability from leadership towards health and safety
+responsibilities.
+ PrimeDrive’s health and safety policy require a review as police officer and a health
+and safety enforcement officer visited the workshop following the accident.
+ The health and safety policy contains another company’s name, indicating that it
+was copied and not properly developed for PrimeDrive’s specific operations and
+risks.
+ There have been major changes in the workplace, such as the introduction of new
+hydraulic-powered lifts, which are not reflected in the health and safety policy.
+ The workforce has increased over time, including the addition of apprentices, but
+the health and safety policy has not been updated to address their training and
+supervision needs.
+ Work activities have changed and expanded, including more repair tasks and
+higher workload pressures, which require updated safety arrangements and
+controls that are not reflected in the current health and safety policy.
+ The existing conditions of poor health and safety management, such as lack of
+maintenance, poor housekeeping, and unsafe practices, shows that the health
+and safety policy is not effective and properly implemented.
+ Roles and responsibilities are unclear, as the LM is handling safety without proper
+training, and directors are not actively involved, which should be clearly defined in
+the health and safety policy.
+ There is no evidence of regular monitoring or review procedures, indicating that the
+health and safety policy is not being actively managed or improved over time.
+ Worker complaints about unsafe conditions, such as faulty equipment and poor
+lighting, have not been addressed, indicating the health and safety policy does not
+include effective consultation arrangements.
+ A serious incident has occurred such ad fatal accident, which clearly indicates that
+existing safety arrangements have failed and the health and safety policy must be
+reviewed to prevent recurrence.
+ Changes in financial decisions, such as cost-cutting and reduced insurance
+coverage, may have impacted safety standards, and the health and safety policy
+should be updated to ensure safety is prioritised over cost.
+Task 3: Risk assessment
+3
+ The risk assessment is not suitable because it is very basic and does not reflect the
+real complexity of vehicle movements in a busy workshop and rear yard, where
+tight spaces and reversing are high-risk activities.
+ The risk assessment is not suitable and sufficient as it is carried out by non-
+competent personnel related to health and safety.
+ It is not based on a systematic hazard identification process, as it only lists a few
+general hazards and misses many serious risks such as collisions, pedestrians
+being struck, and inadequate spaces.
+ The risk assessment underestimates the risk level, as most hazards are rated “low”
+even though the scenario shows tightened spaces, poor visibility, and frequent
+reversing, which are high-risk conditions.
+ The risk assessment ignores inspection pit risks and interaction between moving
+vehicles and workers entering or exiting the workshop through roller shutters.
+ The risk assessment does not include hazards related to poor site layout, such as
+
+-- 3 of 8 --
+
+Answer sheet GIC1_IG1-0062-ENG-OBE-V1 May26 © NEBOSH 2026 page 4 of 8
+blocked vehicles in the rear yard and narrow access paths used by workers
+carrying tools.
+ There is no consideration of pedestrians and customers walking into the workshop
+and rear yard, which increases the risk of vehicle-pedestrian collisions.
+ The existing control of “workers told to be careful” is not a real control measure and
+does not effectively reduce risk, showing weak risk control planning.
+ Responsibilities are poorly defined, as “all workers” are repeatedly listed without
+clear accountability for implementing safety controls.
+ The risk assessment lacks consideration of training needs, even though workers
+rely mainly on experience and apprentices are informally trained.
+ The risk assessment does not consider environmental conditions properly, as
+weather risks are simplified and do not include reduced visibility or slippery
+surfaces affecting vehicle movement.
+ Monitoring arrangements are weak, as “LM keeps an eye on things when free” is
+not a proper way of supervision system.
+ Emergency arrangements are inadequate, as only a first-aid kit is mentioned, with
+no procedures for vehicle collision, entrapment, or serious injury response.
+ The risk assessment is not updated or reviewed regularly, as the review date is
+missing and there is no evidence of periodic review of risk assessment despite
+workplace changes.
+ The risk assessment does not reflect actual workplace conditions such as
+overcrowding, poor lighting, and damaged floor markings that affect safe vehicle
+movement.
+ The control measures are vague and not prioritised according to hierarchy of
+control, relying mainly on warnings and reminders rather than elimination,
+substitution, engineering controls, administrative controls and personal protective
+equipment (PPE).
+ The risk assessment fails to include segregation of vehicles and pedestrians, which
+is essential in a busy workshop environment but completely absent in the
+document.
+ There is no evidence of consultation with workers, despite complaints and unsafe
+practices being present in the scenario.
+Task 4: Demonstrating management commitment
+4
+ The management team shows poor commitment to health and safety by not being
+actively present in the workshop, as workers commented that management are
+“around, but not really around,” meaning safety issues are not properly observed
+or controlled.
+ The lead mechanic (LM), who is responsible for safety, spends most of the time in
+the office dealing with paperwork instead of supervising work activities and
+ensuring safe practices.
+ The business director (BD) mainly works from home and is not regularly involved in
+day-to-day safety management at the workplace.
+ The finance director (FD) visits only once a week and focuses mainly on controlling
+costs rather than ensuring safe working conditions.
+ The management failed to maintain safe equipment, as the hydraulic lift was not
+serviced for over two years and no proper maintenance records were available.
+ When the lift developed faults, management chose temporary and unsafe repairs
+instead of replacing or properly fixing the equipment.
+ Cost-cutting decisions were prioritised over safety, as the FD instructed repairs to
+be done with minimal cost and avoided purchasing new equipment.
+ Worker complaints about unsafe conditions, such as the leaking lift and poor
+lighting, were ignored or delayed, showing lack of concern for worker safety.
+
+-- 4 of 8 --
+
+Answer sheet GIC1_IG1-0062-ENG-OBE-V1 May26 © NEBOSH 2026 page 5 of 8
+ The health and safety policy was outdated, not signed, and even had another
+company’s name, showing that management did not take it seriously.
+ Risk assessments were not properly conducted, reviewed, and management did
+not ensure that all work activities were covered.
+ There was no proper training provided to workers, especially apprentices, who
+learned only by observing others without structured safety guidance.
+ Unsafe practices were tolerated, such as not using barriers around the inspection
+pit and allowing cluttered and messy working conditions.
+ Management failed to ensure proper housekeeping, as oil spills, tools, and cables
+were left on the floor, creating hazards.
+ Poor working conditions, such as inadequate ventilation and dim lighting, were not
+corrected despite being reported by workers.
+ After the accident, the BD has told the enforcement officer it is the LM’s
+responsibility to make sure that all of the documents are in order and to repair the
+hydraulic-powered lift, showing lack of accountability and poor leadership in
+managing health and safety.
+Task 5: Job factors
+5
+ The hydraulic-powered lift was in poor condition, as it had not been serviced for
+over two years and had known defects like oil leakage, increasing the risk of
+sudden failure.
+ The lift had been modified using parts from an old machine and welded without
+proper design or testing, creating an unsafe and unreliable piece of equipment.
+ There was no preventive maintenance system in place, so faults were not properly
+identified or corrected before the lift was used again.
+ No safe system of work was established for lifting operations, meaning the
+mechanic worked under a raised vehicle without proper safety controls.
+ The inspection pit area was unsafe, as barriers were not used and is often left
+leaning against a wall, increasing overall risk in that working zone.
+ Poor supervision contributed to the incident, as no manager was present to check
+the condition of the lift or ensure safe working practices were followed.
+ Inadequate training may have played a role, as workers were not given formal
+instruction on equipment safety or hazard awareness.
+ High workload and time pressure were present, as the workshop was fully booked
+and workers often worked long hours, which may have led to rushing and reduced
+attention to safety.
+ Poor communication of hazards existed, as earlier complaints about the lift were
+not properly recorded or shared with all relevant staff.
+ The workplace environment was poorly maintained, with clutter, oil spills, and
+limited space, which increased overall risk and reduced safe movement.
+ Lighting in parts of the workshop was dim three of the overhead tubes stopped
+working months ago, which could have affected visibility when positioning the
+vehicle and checking the lift.
+ Lack of inspection and monitoring allowed unsafe equipment to remain in use, as
+no regular checks were carried out to ensure the lift was safe before operation.
+Task 6: Reactive monitoring methods
+6
+ PrimeDrive should introduce a formal accident reporting system so that all
+incidents, including serious injuries like the fatal lift collapse, are properly
+recorded, investigated, and reviewed to prevent recurrence.
+
+-- 5 of 8 --
+
+Answer sheet GIC1_IG1-0062-ENG-OBE-V1 May26 © NEBOSH 2026 page 6 of 8
+ A near-miss reporting system should be implemented, as workers previously nearly
+fell into the inspection pit but these incidents were ignored instead of being
+reported and investigated.
+ Incident investigation procedures should be established to identify root causes,
+especially for events such as the hydraulic lift failure and earlier equipment
+defects reported by workers.
+ Investigation team need to be set involving competent personnels for carrying out
+the detailed investigation to identify the immediate cause and root causes in order
+to prevent the recurrence of incidents.
+ Records of unsafe conditions should be maintained, including equipment failures
+like oil leaks and unusual noises from the lift, which were early warning signs
+before the incident.
+ Worker absence and sickness records should be monitored and given mental
+health awareness trainings, as apprentices and two of the mechanics do not
+attend work due to being distressed by the fatality.
+ Complaints from workers should be formally recorded and reviewed, since
+concerns about poor lighting and faulty equipment were raised but not tracked or
+resolved.
+ Maintenance records should be documented and reviewed, particularly for critical
+equipment like hydraulic lifts, to identify patterns of repeated faults or failures.
+ Enforcement actions by legal authorities should be recorded and acted upon,
+especially after the visit from police and health and safety authorities following the
+fatal accident.
+ Insurance claims and compensation cases should be monitored, as the company
+has reduced insurance coverage and may face claims after the fatality.
+ Records of property damage incidents, such as the earlier vehicle damage during
+reversing, should be analysed to identify trends and improve safety controls.
+ Overtime and working hours should be monitored, as long working hours and
+fatigue may lead to unsafe practices and incidents.
+ Training records and competency gaps should be reviewed after incidents,
+especially since apprentices were not formally trained and relied on observation.
+ Customer complaints related to health and safety should be tracked, as declining
+customer visits after the incident indicate reputational damage linked to safety
+failures.
+ Audit findings and non-conformities should be documented and reviewed,
+particularly issues like poor housekeeping, blocked access routes, and unsafe
+storage practices.
+ Review of emergency response should be carried out after incidents, to understand
+how effectively workers responded to the trapped mechanic and coordinated with
+emergency services.
+Task 7: Developing a safe system of work (SSOW)
+7
+ The written SSOW should clearly define the scope of work inside the inspection pit,
+including inspection, repair, and testing of vehicles from underneath raised
+vehicles.
+ The SSOW should describe all identified hazards such as vehicle collapse, falling
+tools or components, hydraulic lift failure, oil leaks, confined space risks, and poor
+lighting conditions.
+ The SSOW should specify that only properly maintained and fully serviced
+hydraulic-powered lifts are permitted for use, addressing the faulty and unserviced
+lift mentioned in the scenario.
+ The SSOW must require pre-use checks of the lifting equipment, including
+checking for leaks, abnormal noises, cracks, or signs of wear before any vehicle
+
+-- 6 of 8 --
+
+Answer sheet GIC1_IG1-0062-ENG-OBE-V1 May26 © NEBOSH 2026 page 7 of 8
+is raised.
+ The SSOW should clearly state that vehicles must be correctly positioned and
+securely supported before any worker enters the inspection pit to prevent
+crushing hazards.
+ The SSOW should require the use of safety barriers around the inspection pit
+whenever it is not actively in use, as barriers were previously left unused and
+leaning against walls.
+ The SSOW must include a strict rule that no worker is allowed under a vehicle
+unless it is fully secured and stable, with mechanical locks or safety supports
+engaged.
+ The SSOW should specify that ignition keys must be removed and vehicles isolated
+to prevent accidental movement during inspection or repair work.
+ The SSOW should ensure only trained, authorised, and competent workers are
+allowed to work inside the inspection pit, addressing lack of formal training seen in
+the scenario.
+ The SSOW should include requirements for proper supervision by a competent
+person during all lifting and pit operations, as lack of oversight contributed to
+unsafe practices.
+ The SSOW procedure must include requirements for adequate lighting inside the
+inspection pit, including portable lighting, to address the poor visibility issues in
+the workshop.
+ The SSOW should require workers to wear appropriate PPE such as safety boots,
+gloves, helmets, and high-visibility clothing while working in or around the
+inspection pit.
+ The SSOW should include clear communication methods between workers inside
+and outside the pit, such as verbal instructions or hand signals, to prevent
+misunderstandings.
+ The SSOW must include housekeeping requirements ensuring tools, cables, and
+equipment are kept clear of walkways and inspection pit edges to reduce slip, trip,
+and fall risks.
+ The SSOW procedure should require immediate reporting of any defects such as
+hydraulic leaks, unusual noises, or equipment damage, and work should stop until
+resolved.
+ The SSOW should include a strict prohibition on makeshift repairs or unsafe
+modifications to lifting equipment, addressing the unsafe welding repair done by
+the LM.
+ The SSOW must include emergency procedures, including what actions to take in
+case of lift failure, vehicle collapse, or worker entrapment, as occurred in the fatal
+incident.
+ The SSOW should ensure proper ventilation is maintained when working near or
+inside the pit to prevent build-up of fumes from engines and welding activities.
+ The SSOW procedure should include proper access and egress requirements,
+such as safe entry points, ladders, and clear pathways to prevent falls into the pit.
+ The SSOW should include a review and update process, ensuring it is regularly
+updated after incidents, changes in equipment, or modifications in work
+processes.
+Task 8: Reviewing health and safety performance
+8
+ PrimeDrive needs to review health and safety performance after the fatal accident,
+as a serious incident clearly shows that existing control measures have failed and
+need urgent evaluation and improvement.
+ PrimeDrive should review health and safety performance due to enforcement
+involvement, as police and a health and safety enforcement officer visited the site
+
+-- 7 of 8 --
+
+Answer sheet GIC1_IG1-0062-ENG-OBE-V1 May26 © NEBOSH 2026 page 8 of 8
+and identified serious legal and safety failures in equipment, maintenance, and
+documentation.
+ The company must review health and safety performance because legal
+compliance has been questioned, with missing maintenance records, outdated
+risk assessments, and an invalid health and safety policy.
+ A review of health and safety performance is required due to repeated equipment
+failures, such as the hydraulic lift leaking, making noise, and ultimately collapsing,
+indicating poor maintenance and ineffective control measures.
+ Worker complaints and near misses are important reasons that require review of
+health and safety performance, as employees reported unsafe conditions like
+poor lighting, inspection pit hazards, and equipment defects that were not
+addressed.
+ Increasing workload and long working hours also require review, as extended shifts
+and fatigue may reduce attention and increase the likelihood of unsafe actions
+and human error.
+ Changes in the workplace, such as purchase of new hydraulic lifts and increased
+number of workers, indicates that existing controls may no longer be suitable or
+sufficient which require review of health and safety performance.
+ Poor housekeeping conditions, including oil spills, clutter, and trailing cables, show
+ongoing risks that suggest existing controls are not effective and require review of
+health and safety performance.
+ Financial decisions affecting safety, such as cost-cutting and reduced insurance
+coverage, require review of health and safety performance to ensure safety is not
+being compromised for business savings.
+ A decline in customers after the incident also indicates reputational damage,
+making it important to review of health and safety performance to rebuild trust and
+ensure safe operations.
+Your total
+word count* 3188
+* please note that this form already has 261 words (excluding text boxes and footers),
+which you can deduct from your total amount if you are using your word processor’s word
+count function.
+Documents and sources
+of information you used
+in your examination
+Course notes, NEBOSH Textbook and Supporting Document
+1 - Risk assessment: Vehicle movements in workshop and
+rear yard.
+End of examination
+Now follow the instructions on submitting your answers in the NEBOSH Certificate Digital
+Assessment - Technical Learner Guide, English. All guidance documents can be found on
+the NEBOSH website:
+https://www.nebosh.org.uk/digital-assessments/certificate/resources-to-help-you-prepare/
+
+-- 8 of 8 --
+

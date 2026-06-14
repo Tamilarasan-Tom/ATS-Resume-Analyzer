@@ -1,0 +1,877 @@
+/* ==========================================
+   🤖 Antigravity ATS Analyzer Premium CSS
+   ========================================== */
+
+/* 1. Theme Configuration & Variables */
+:root {
+  --font-title: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Colors - Sleek Dark Slate Palette */
+  --bg-primary: #0a0e17;
+  --bg-secondary: #111827;
+  --card-bg: rgba(17, 24, 39, 0.7);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --card-glow: rgba(59, 130, 246, 0.15);
+
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --text-dark: #4b5563;
+
+  /* Accent Glows (HSL for dynamic opacity handling) */
+  --color-primary: 217, 91%, 60%;  /* Electric Blue */
+  --color-success: 142, 71%, 45%;  /* Emerald Green */
+  --color-warning: 38, 92%, 50%;   /* Bright Amber */
+  --color-danger: 0, 84%, 60%;     /* Crimson Red */
+
+  --border-radius-lg: 16px;
+  --border-radius-md: 8px;
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 2. Global Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 3. Floating Glow Orbs Background */
+.glow-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.15;
+  animation: float 20s infinite alternate ease-in-out;
+}
+
+.orb-1 {
+  width: 50vw;
+  height: 50vw;
+  background: radial-gradient(circle, hsla(var(--color-primary), 1) 0%, transparent 70%);
+  top: -10vw;
+  right: -10vw;
+}
+
+.orb-2 {
+  width: 40vw;
+  height: 40vw;
+  background: radial-gradient(circle, hsla(var(--color-success), 1) 0%, transparent 70%);
+  bottom: -5vw;
+  left: -10vw;
+  animation-delay: -5s;
+}
+
+@keyframes float {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(50px, -50px) scale(1.1); }
+  100% { transform: translate(-30px, 40px) scale(0.95); }
+}
+
+/* 4. App Layout Container */
+.app-container {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* 5. Header Styling */
+.app-header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.logo-icon {
+  font-size: 2.5rem;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.app-header h1 {
+  font-family: var(--font-title);
+  font-size: 2.8rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #ffffff 30%, hsla(var(--color-primary), 1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.5px;
+}
+
+.app-header .subtitle {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+/* 6. Card Base & Glassmorphism Design */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--border-radius-lg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: var(--transition-smooth);
+}
+
+.card:hover {
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4), 0 0 25px var(--card-glow);
+}
+
+/* 7. Upload Area Styling */
+.upload-card {
+  padding: 50px 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.upload-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.upload-icon {
+  font-size: 4rem;
+  transition: var(--transition-smooth);
+}
+
+.upload-card:hover .upload-icon {
+  transform: translateY(-8px);
+}
+
+.upload-card h2 {
+  font-family: var(--font-title);
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.upload-card p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.browse-link {
+  color: hsla(var(--color-primary), 1);
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.file-limits {
+  font-size: 0.85rem;
+  color: var(--text-dark);
+  margin-top: 10px;
+}
+
+/* Dragover Active State */
+.upload-card.dragover {
+  border-color: hsla(var(--color-primary), 1);
+  background: rgba(59, 130, 246, 0.08);
+  box-shadow: 0 0 35px rgba(59, 130, 246, 0.25);
+  transform: scale(1.02);
+}
+
+/* 8. Loader & Spinner */
+.loading-card {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.loader-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  border-top-color: hsla(var(--color-primary), 1);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-card h3 {
+  font-family: var(--font-title);
+  font-size: 1.4rem;
+}
+
+.loading-card p {
+  color: var(--text-muted);
+}
+
+/* 9. Dashboard Card & Meta Info */
+.dashboard-card {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.candidate-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.candidate-meta h2 {
+  font-family: var(--font-title);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.contact-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.contact-badge {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Recommendation Badge Custom Styling */
+.badge {
+  border-radius: 24px;
+  padding: 8px 20px;
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin-top: 4px;
+}
+
+.badge-strong {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid hsla(var(--color-success), 1);
+  color: hsla(var(--color-success), 1);
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
+}
+
+.badge-consider {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid hsla(var(--color-warning), 1);
+  color: hsla(var(--color-warning), 1);
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.2);
+}
+
+.badge-reject {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid hsla(var(--color-danger), 1);
+  color: hsla(var(--color-danger), 1);
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.2);
+}
+
+/* 10. Circular Progress Gauges */
+.score-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  text-align: center;
+}
+
+.score-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: var(--border-radius-lg);
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.circle-container {
+  position: relative;
+  width: 110px;
+  height: 110px;
+}
+
+.score-svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.bg-circle {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.05);
+  stroke-width: 6;
+}
+
+.fg-circle {
+  fill: none;
+  stroke-width: 6;
+  stroke-linecap: round;
+  /* Circular math: C = 2 * pi * r = 2 * 3.14159 * 42 = 263.89 */
+  stroke-dasharray: 264;
+  stroke-dashoffset: 264;
+  transition: stroke-dashoffset 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.overall-glow { stroke: hsla(var(--color-success), 1); }
+.keyword-glow { stroke: hsla(var(--color-primary), 1); }
+.skills-glow { stroke: hsla(var(--color-primary), 1); }
+.formatting-glow { stroke: hsla(var(--color-primary), 1); }
+
+.circle-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.percent-val {
+  font-family: var(--font-title);
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.score-card h4 {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Main Score Card Special Highlight */
+.main-score {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.main-score .percent-val {
+  font-size: 1.9rem;
+}
+
+/* 11. Navigation Tab System */
+.tabs-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.tabs-nav {
+  display: flex;
+  background: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid var(--card-border);
+  overflow-x: auto;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-family: var(--font-title);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 16px 24px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: var(--transition-smooth);
+  border-bottom: 2px solid transparent;
+}
+
+.tab-btn:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.tab-btn.active {
+  color: hsla(var(--color-primary), 1);
+  border-bottom-color: hsla(var(--color-primary), 1);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* Tab Panels Content Container */
+.tab-content-container {
+  padding: 30px;
+}
+
+.tab-pane {
+  display: none;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.tab-pane.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tab-pane h3 {
+  font-family: var(--font-title);
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.tab-intro {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+/* 12. Grid & Helper Layouts */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.overview-list-card {
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: var(--border-radius-md);
+  padding: 20px;
+}
+
+.overview-list-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 8px;
+}
+
+/* Lists and Checklist Components */
+.verification-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.verification-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+}
+
+.check-list-positive, .check-list-negative {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.check-list-positive li::before {
+  content: '✓';
+  color: hsla(var(--color-success), 1);
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.check-list-negative li::before {
+  content: '✗';
+  color: hsla(var(--color-danger), 1);
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.strengths-weaknesses-wrapper h4 {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 12px 0 6px 0;
+}
+
+/* 13. Skill Gap Interactive Analysis Grid */
+.skills-analysis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.skill-category-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: var(--border-radius-md);
+  padding: 16px;
+}
+
+.skill-category-card h4 {
+  font-family: var(--font-title);
+  font-size: 1rem;
+  text-transform: capitalize;
+  margin-bottom: 12px;
+  color: hsla(var(--color-primary), 1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 6px;
+}
+
+.skill-badges-container {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.skill-tag {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.skill-tag.found {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: #a7f3d0;
+}
+
+.skill-tag.missing {
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #fecaca;
+}
+
+/* Warning & Alerts */
+.warning-banner {
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  border-radius: var(--border-radius-md);
+  padding: 14px;
+  color: #fde68a;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+/* 14. Detailed Table Styling */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--card-border);
+}
+
+.feedback-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.feedback-table th {
+  background: rgba(0, 0, 0, 0.3);
+  color: var(--text-main);
+  font-family: var(--font-title);
+  font-weight: 600;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.feedback-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  color: var(--text-muted);
+  vertical-align: top;
+}
+
+.feedback-table tr:hover td {
+  background: rgba(255, 255, 255, 0.01);
+  color: #fff;
+}
+
+.feedback-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* 15. Action Checklist */
+.improvements-checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checklist-item {
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: var(--border-radius-md);
+  padding: 16px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  transition: var(--transition-smooth);
+}
+
+.checklist-item:hover {
+  background: rgba(255, 255, 255, 0.02);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.checklist-chk {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.checklist-chk.checked {
+  background: hsla(var(--color-success), 1);
+  border-color: hsla(var(--color-success), 1);
+  color: #fff;
+}
+
+.checklist-content h4 {
+  font-size: 1rem;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.checklist-content p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Checked Item Styling */
+.checklist-item.item-completed .checklist-content h4 {
+  text-decoration: line-through;
+  color: var(--text-dark);
+}
+
+.checklist-item.item-completed .checklist-content p {
+  color: var(--text-dark);
+}
+
+/* 16. Rewritten Textbox Containers */
+.rewrite-container {
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: var(--border-radius-md);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.rewrite-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.rewrite-header h4 {
+  font-family: var(--font-title);
+  color: #fff;
+  font-size: 1rem;
+}
+
+.rewrite-textbox {
+  width: 100%;
+  height: 180px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 6px;
+  color: #a7f3d0; /* Soft green for copy code content */
+  font-family: Consolas, Monaco, "Courier New", monospace;
+  font-size: 0.85rem;
+  padding: 14px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.rewrite-textbox:focus {
+  outline: none;
+  border-color: hsla(var(--color-primary), 1);
+}
+
+/* 17. Button Component Library */
+.btn {
+  background: linear-gradient(135deg, hsla(var(--color-primary), 1) 0%, #2563eb 100%);
+  border: none;
+  color: #fff;
+  font-family: var(--font-title);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+  transition: var(--transition-smooth);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.5), 0 0 15px rgba(59, 130, 246, 0.4);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn.secondary {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  box-shadow: none;
+}
+
+.btn.secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: none;
+}
+
+.copy-btn {
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  color: #60a5fa;
+  font-family: var(--font-title);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.copy-btn:hover {
+  background: hsla(var(--color-primary), 1);
+  color: #fff;
+  border-color: hsla(var(--color-primary), 1);
+}
+
+.copy-btn.copied {
+  background: hsla(var(--color-success), 1);
+  color: #fff;
+  border-color: hsla(var(--color-success), 1);
+}
+
+.results-actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* 18. Footer Styling */
+.app-footer-bar {
+  text-align: center;
+  padding: 24px;
+  color: var(--text-dark);
+  font-size: 0.8rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+  background: rgba(0, 0, 0, 0.1);
+}
+
+/* 19. Utilities */
+.hidden {
+  display: none !important;
+}
+
+/* 20. Responsive Media Queries */
+@media (max-width: 768px) {
+  .app-header h1 {
+    font-size: 2.2rem;
+  }
+  .dashboard-card {
+    padding: 20px;
+  }
+  .candidate-meta h2 {
+    font-size: 1.8rem;
+  }
+  .tab-content-container {
+    padding: 20px 10px;
+  }
+  .tab-btn {
+    padding: 12px 16px;
+    font-size: 0.85rem;
+  }
+  .score-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
